@@ -5,3 +5,5 @@ bin/
 
 #Ignore all .tmp files
 *.tmp
+
+#Test comment
